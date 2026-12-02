@@ -4,9 +4,10 @@ Small, practical AI tools that take busywork off people.
 
 ## Products
 
-**[job-nightshift](https://github.com/kici-studio/job-nightshift)**
-AI agents that find, screen and prepare job applications overnight.
-You review one page in the morning. *In development.*
+<table><tr>
+<td width="260"><a href="https://github.com/kici-studio/job-nightshift"><img src="https://raw.githubusercontent.com/kici-studio/.github/main/profile/assets/nightshift.png" alt="Doodle: agents search, screen and prepare at night; you approve in the morning" width="240"></a></td>
+<td><b><a href="https://github.com/kici-studio/job-nightshift">job-nightshift</a></b><br>AI agents that find, screen and prepare job applications overnight. You review one page in the morning.</td>
+</tr></table>
 
 ## How we build
 
